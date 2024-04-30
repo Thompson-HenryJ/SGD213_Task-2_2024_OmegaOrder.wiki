@@ -1,6 +1,8 @@
 ## (ProjectName)
 ### Omega Order 
-Henry Thompson, Fraser Medhurst, Edward Adams
+#### Henry Thompson
+ID:1142867
+#### Fraser Medhurst, Edward Adams
 
 ## Introduction
 This wiki is the client technical specification document for the project (ProjectName).
