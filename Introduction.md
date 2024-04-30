@@ -1,1 +1,0 @@
-This wiki is the client technical specification document for the project (ProjectName). The project is being undertaking by the team Omega Order for Daniell Begouff.
