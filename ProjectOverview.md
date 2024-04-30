@@ -33,6 +33,7 @@
 ### Signatures
 
 | Name | Student ID | Signature |
+| --- | --- | ---|
 | Henry Thompson | 1142867 | _______ |
 | Fraser Medhurst | 1099028 | _______ |
 | Edward Adams | 1161360 | _______ |
