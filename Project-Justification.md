@@ -1,6 +1,8 @@
 
 ## Brief
 
+---
+
 ## Communication
 
 * Which platform/s are you intending on releasing the game on, and which input peripherals are you wishing the game to support?
