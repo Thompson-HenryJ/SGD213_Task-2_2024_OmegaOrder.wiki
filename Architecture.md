@@ -9,5 +9,5 @@
 ### Option 3
 
 ## Game Objects and Variables
-[Game Object](Game-Objects)
-[Game Variables](Game-Variables)
+* [Game Object](Game-Objects)
+* [Game Variables](Game-Variables)
