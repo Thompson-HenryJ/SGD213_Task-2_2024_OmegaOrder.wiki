@@ -11,3 +11,6 @@
 ## Game Objects and Variables
 * [Game Object](Game-Objects)
 * [Game Variables](Game-Variables)
+
+## User interface
+* [Input Mappings](Input-Mappings)
