@@ -1,4 +1,3 @@
-# Client Specification Document
 ## (ProjectName)
 ### Omega Order 
 Henry Thompson, Fraser Medhurst, Edward Adams
