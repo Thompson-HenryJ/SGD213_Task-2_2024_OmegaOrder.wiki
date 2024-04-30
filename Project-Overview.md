@@ -3,6 +3,8 @@
 ### Project Name
 (Project Name)
 
+---
+
 ### Description 
 
 ### Project Start Date
@@ -14,6 +16,7 @@
 ### Justification
 * [Project Justification](Project-Justification)
 
+---
 
 ## Statement of Works
 
@@ -23,11 +26,15 @@
 
 ### Assumptions
 
+---
+
 ## Milestones
 
 | Phase | Completion Date |
 | --- | --- |
 | Due Date | 31st of May 2024 |
+
+---
 
 ## Agreement 
 
