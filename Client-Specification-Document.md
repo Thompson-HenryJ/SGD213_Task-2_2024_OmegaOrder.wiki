@@ -1,12 +1,15 @@
 ## (ProjectName)
 ### Omega Order 
+
 #### Henry Thompson
-Student ID:1142867
+Student ID: 1142867
 Email: hjt014@student.usc.edu.au
 #### Fraser Medhurst
-ID:1099028
-
+ID: 1099028
+Email: frm001@student.usc.edu.au
 #### Edward Adams
+Student ID: 1161360
+Email: e_a055@student.usc.edu.au
 
 ## Introduction
 This wiki is the client technical specification document for the project (ProjectName).
