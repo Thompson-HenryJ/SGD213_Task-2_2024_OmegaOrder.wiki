@@ -19,5 +19,5 @@ This project is to be completed as of 31st of May 2024.
 
 ## Table of Contents
 
-* [Proposal](Proposal)
 * [Architecture](Architecture)
+* [Proposal](Proposal)
