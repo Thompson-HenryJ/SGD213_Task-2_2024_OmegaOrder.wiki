@@ -31,11 +31,12 @@
 ## Agreement 
 
 ### Signatures
-
+#### Client
 | Client Name | Date | Signature |
 | --- | --- | --- |
-| Daniell Begouff | _____ | _____ |
+| Daniell Begouff | _____ | _________ |
 
+#### Team
 | Team Rep Name | Student ID | Date | Signature |
 | --- | --- | ---|
 | Henry Thompson | 1142867 | _____ | _______ |
