@@ -20,5 +20,5 @@ This project is to be completed as of 31st of May 2024.
 ## Table of Contents
 
 * [Architecture](Architecture)
-* [Proposal](Proposal)
+* [Project Overview](Project-Overview)
 * [Considerations](Considerations)
