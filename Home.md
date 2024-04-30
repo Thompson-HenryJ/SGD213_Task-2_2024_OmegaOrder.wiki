@@ -2,4 +2,7 @@
 ## Omega Order 
 ### Henry Thompson, Fraser Medhurst, Edward Adams
 
-* [Introduction](Introduction/index.md)
+## Introduction
+This wiki is the client technical specification document for the project (ProjectName).
+The project is being undertaking by the team Omega Order for Daniell Begouff.
+This project is to be completed as of 31st of May 2024. 
