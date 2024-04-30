@@ -5,7 +5,7 @@
 Student ID: 1142867
 Email: hjt014@student.usc.edu.au
 #### Fraser Medhurst
-ID: 1099028
+Student ID: 1099028
 Email: frm001@student.usc.edu.au
 #### Edward Adams
 Student ID: 1161360
