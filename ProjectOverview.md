@@ -34,6 +34,7 @@
 
 | Client Name | Date | Signature |
 | --- | --- | --- |
+| Daniell Begouff | _____ | _____ |
 
 | Team Rep Name | Student ID | Date | Signature |
 | --- | --- | ---|
