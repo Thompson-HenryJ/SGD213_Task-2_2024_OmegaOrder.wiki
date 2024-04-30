@@ -21,3 +21,4 @@ This project is to be completed as of 31st of May 2024.
 
 * [Architecture](Architecture)
 * [Proposal](Proposal)
+* [Considerations](Considerations)
