@@ -7,3 +7,8 @@
 | Player runs out of health | Destroy player avatar and stop play |
 | Player runs out of bullets | Disable shoot functionality |
 | Player defeats all enemies | Finish game (For prototype only, close game) |
+
+---
+
+[Back]()
+[Home](Home)
