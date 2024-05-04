@@ -56,7 +56,7 @@ Structured to manage effective communication between different systems. Systems 
 ---
 
 ## Game Objects and Variables
-* [Game Object](Game-Objects)
+* [Game Objects](Game-Objects)
 * [Game Variables](Game-Variables)
 
 ---
