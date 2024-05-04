@@ -55,6 +55,16 @@ Structured to manage effective communication between different systems. Systems 
 
 ---
 
+## Chosen Architectural Option
+
+Component-Based Architecture (CBA)
+This is Unity’s encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
+
+[UML Diagram](UML-Diagram)
+
+---
+
+
 ## Game Objects and Variables
 * [Game Objects](Game-Objects)
 * [Game Variables](Game-Variables)
