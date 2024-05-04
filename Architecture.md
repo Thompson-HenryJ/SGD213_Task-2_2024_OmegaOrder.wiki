@@ -63,9 +63,8 @@ Structured to manage effective communication between different systems. Systems 
 
 ## Important Game Events
 
-[Player Character](Player-Character)
-
-[Enemy Character](Enemy-Character)
+* [Player Character](Player-Character)
+* [Enemy Character](Enemy-Character)
 
 ---
 
