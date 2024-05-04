@@ -37,7 +37,7 @@ This is Unity’s encouraged architecture and it's because of the design philoso
 * Plus a very flexible & customizable structure
 
 #### Cons
-* Large number of components can introduce complexity within the project, thinking about organisation and maintenance
+* Large number of components can introduce complexity within the project, thinking about organisation and maintenance. The use of abstract classes and interfaces allows developers to more readily understand the interactions between components. 
 * Performance optimisation won’t be at the same level as some of the more specialised architectures
 
 
