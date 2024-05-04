@@ -10,9 +10,9 @@
 The client, Daniell Begouff, is an educator that is currently teaching in the Creative Industries field.  Their history includes being a game developer for a major game studio, having worked on the sequel to a game that is recognised as being one of the most influential and pioneering first person shooter games of all time.
 The client has requested that OmegaOrder develop a template for a First Person Shooter game that he can use for educational purposes in his classes.
 Mr Begouff has listed the following games as influences for the FPS template:
-Doom
-Halo 1 & 2
-Duke Nukem
+* Doom
+* Halo 1 & 2
+* Duke Nukem
 The game is required to have a basic AI that controls enemy characters, enabling them to move around, and, when they are within range of the player, look in their direction.
 The player character should be able to move and look around, and to equip and swap between two weapons, and have the ability to throw a grenade.
 
