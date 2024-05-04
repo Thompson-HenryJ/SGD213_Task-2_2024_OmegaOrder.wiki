@@ -14,6 +14,7 @@ Separates gameObjects into three. These are Entities, which are core objects. Co
 * Learning curve for unfamiliar developers
 * May be too complex & overload of work necessary
 
+--
 
 ### Option 2: Data-Oriented Design (DOD)
 To optimise the processing of data. By providing efficient data storage & processing it results in improved overall performance. While also significantly improving memory access efficiency, faster data processing and overall performance gains.
