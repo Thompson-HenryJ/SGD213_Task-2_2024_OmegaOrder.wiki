@@ -45,6 +45,11 @@ Team members should use all means necessary to communicate to the rest of the te
 
 #### Issue 
 Mental Health Risk
-
+#### Assessing
+Fraser suffers from Major Depressive Disorder which can impact on his concentration and motivation.  Additionally, his working environment isn’t very conducive to study.
+#### Mitigation
+The project would benefit from regular communication between Fraser and the rest of the team members to keep him focused and on task, in line with the deadlines that have been agreed upon for each of the components of the project.  To mitigate the issues around his working environment, Fraser undertakes his work as much as possible when others in his household are either away or asleep.
+#### Monitoring
+-
 ### Risks specific to Edward
 
