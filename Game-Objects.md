@@ -1,3 +1,5 @@
+## Game Objects
+
 | Game Object | Description | Type |
 | --- | --- | --- |
 | Current Level | The current scene that the player is existing on | Level Scene |
@@ -9,3 +11,7 @@
 | Health Pickup | Health pickup which increases the players health |   |
 | Ammo Pickup | Ammo pickup which increases the amount of bullets available to fire |   |
 | Weapon Pickup | Picks up and unlocks the specified weapon for player |   |
+
+---
+
+[Home](Home)
