@@ -58,7 +58,10 @@ Structured to manage effective communication between different systems. Systems 
 ## Chosen Architectural Option
 
 Component-Based Architecture (CBA)
+
 This is Unity’s encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
+
+This architectural option has been selected as this is not only the encouraged architectural form by unity but also the most used option by our team allowing us to utilise our prior knowledge and experience to complete this project effectively within our given time frame.
 
 [UML Diagram](UML-Diagram)
 
