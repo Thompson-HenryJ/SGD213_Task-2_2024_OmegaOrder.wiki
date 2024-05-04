@@ -15,6 +15,8 @@ General Illness
 Keeping track of personal conditions and any additional stresses
 #### Mitigation
 Focusing on allocating tasks between group members to try and keep everyone experiencing minimal stress to help prevent overwork and fatigue leading to decrease in productivity due to falling ill
+#### Monitoring
+Constant contact with group incase of issue arising
 
 #### Issue
 Lack of knowledge
@@ -23,6 +25,16 @@ We are in the stage where we are still learning thus do not have a full understa
 #### Mitigation
 Focusing on communication between team members whilst also communicating with our lecturer in class to help determine where we may fall behind
 #### Monitoring
+Constant contact with group incase of issue arising
+
+#### Issue
+Conflicting Priorities and Time Constraints
+#### Assessing
+As students, each member of the team has a number of assessments competing for their time and which are due at approximately the same date that the project is due for submission.
+#### Mitigation
+Team members should try to only nominate themselves for tasks that they are able to complete within the given time frame.
+#### Monitoring
+Team members should use all means necessary to communicate to the rest of the team if they are struggling to meet a deadline to allow any change in tasks to occur for increasing productivity to create the task before the deadline.
 
 
 #### Risks specific to Henry
