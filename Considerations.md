@@ -37,7 +37,7 @@ Team members should try to only nominate themselves for tasks that they are able
 Team members should use all means necessary to communicate to the rest of the team if they are struggling to meet a deadline to allow any change in tasks to occur for increasing productivity to create the task before the deadline.
 
 
-#### Risks specific to Henry
-#### Risks specific to Fraser
-#### Risks specific to Edward
+### Risks specific to Henry
+### Risks specific to Fraser
+### Risks specific to Edward
 
