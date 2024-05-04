@@ -1,4 +1,4 @@
-## Game Objects
+# Game Objects
 
 | Game Object | Description | Type |
 | --- | --- | --- |
