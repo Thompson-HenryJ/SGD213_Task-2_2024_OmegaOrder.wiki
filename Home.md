@@ -1,5 +1,5 @@
 # Client Specification Document
-## (ProjectName)
+## Project Begouff
 ### Omega Order 
 
 #### Henry Thompson
@@ -14,7 +14,7 @@ Email: e_a055@student.usc.edu.au
 
 ---
 ## Introduction
-This wiki is the client technical specification document for the project (ProjectName).
+This wiki is the client technical specification document for the project Begouff.
 The project is being undertaking by the team Omega Order for Daniell Begouff.
 This project is to be completed as of 31st of May 2024. 
 
