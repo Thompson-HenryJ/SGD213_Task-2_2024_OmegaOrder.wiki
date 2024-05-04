@@ -13,6 +13,7 @@
 | Weapon Pickup | Picks up and unlocks the specified weapon for player |   |
 
 ---
+---
 
 [Back](Architecture)
 
