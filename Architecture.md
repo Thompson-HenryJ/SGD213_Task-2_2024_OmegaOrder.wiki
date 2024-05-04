@@ -14,7 +14,6 @@ Separates gameObjects into three. These are Entities, which are core objects. Co
 * Learning curve for unfamiliar developers
 * May be too complex & overload of work necessary
 
---
 
 ### Option 2: Data-Oriented Design (DOD)
 To optimise the processing of data. By providing efficient data storage & processing it results in improved overall performance. While also significantly improving memory access efficiency, faster data processing and overall performance gains.
@@ -23,7 +22,6 @@ To optimise the processing of data. By providing efficient data storage & proces
 * Better data processing, by optimising memory access & CPU cache utilisation
 * Suited for games with large datasets or rapid data processing
 * Optimising the memory access efficiency which results in improved overall performance.
-
 
 #### Cons
 * A fairly large learning curve, developers need to understand and familiarise themselves with data-oriented design principles & techniques
@@ -42,6 +40,7 @@ This is Unity’s encouraged architecture and it's because of the design philoso
 * Large number of components can introduce complexity within the project, thinking about organisation and maintenance
 * Performance optimisation won’t be at the same level as some of the more specialised architectures
 
+
 ### Option 4: Service-Oriented Architecture (SOA)
 Structured to manage effective communication between different systems. Systems are treated as a service and these are capable of performing very specific functions, all while interacting with other systems. 
 
@@ -53,7 +52,6 @@ Structured to manage effective communication between different systems. Systems 
 #### Cons
 * Potential problems of unwanted complexity, proliferation of services and interfaces
 * Abstraction levels may be high, challenges in system maintenance & performance optimisation
-
 
 ---
 
