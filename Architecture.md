@@ -32,7 +32,7 @@ To optimise the processing of data. By providing efficient data storage & proces
 This is Unity’s encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
 
 #### Pros
-* An increased amount of potential code reusability
+* An increased amount of potential code reusability (_Inheritance_)
 * Share behaviours among objects
 * Plus a very flexible & customizable structure
 
