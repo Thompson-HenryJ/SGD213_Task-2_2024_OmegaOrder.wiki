@@ -29,7 +29,30 @@ To optimise the processing of data. By providing efficient data storage & proces
 * Requires a different more special approach toward problems solving & system design, which can be challenging
 
 
-### Option 3
+### Option 3: Component-Based Architecture (CBA)
+This is Unity’s encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
+
+#### Pros
+* An increased amount of potential code reusability
+* Share behaviours among objects
+* Plus a very flexible & customizable structure
+
+#### Cons
+* Large number of components can introduce complexity within the project, thinking about organisation and maintenance
+* Performance optimisation won’t be at the same level as some of the more specialised architectures
+
+### Option 4: Service-Oriented Architecture (SOA)
+Structured to manage effective communication between different systems. Systems are treated as a service and these are capable of performing very specific functions, all while interacting with other systems. 
+
+#### Pros
+* Benefits from the inter-system communication by providing well-defined interfaces & communication channels
+* Large scale & complex games where various subsystems are required to work together without fail and problems
+* Allows for independent development & scalability because of the provided structure
+
+#### Cons
+* Potential problems of unwanted complexity, proliferation of services and interfaces
+* Abstraction levels may be high, challenges in system maintenance & performance optimisation
+
 
 ---
 
