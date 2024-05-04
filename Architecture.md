@@ -37,8 +37,9 @@ This is Unity’s encouraged architecture and it's because of the design philoso
 * Plus a very flexible & customizable structure
 
 #### Cons
-* Large number of components can introduce complexity within the project, thinking about organisation and maintenance. The use of abstract classes and interfaces allows developers to more readily understand the interactions between components. 
-* Performance optimisation won’t be at the same level as some of the more specialised architectures
+* Large number of components can introduce complexity within the project requiring developers to consider the implications on organisation and maintenance on the projects code. 
+The use of abstract classes and interfaces allows developers to more readily understand the interactions between components. 
+* Performance optimisation won’t be at the same level as some of the more specialised architectures.
 
 
 ### Option 4: Service-Oriented Architecture (SOA)
@@ -59,9 +60,9 @@ Structured to manage effective communication between different systems. Systems 
 
 Component-Based Architecture (CBA)
 
-This is Unity’s encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
+This is Unity’s inherently encouraged architecture and it's because of the design philosophy. Where gameObjects are composed of components representing specific functions. Components encapsulating behaviours of said objects, for example the rendering, physics or scripting log. 
 
-This architectural option has been selected as this is not only the encouraged architectural form by unity but also the most used option by our team allowing us to utilise our prior knowledge and experience to complete this project effectively within our given time frame.
+This architectural option has been selected as this is not only the encouraged architectural form by unity, but also the most used option by our team allowing us to utilise our prior knowledge and experience to complete this project effectively within our given time frame.
 
 [UML Diagram](UML-Diagram)
 
@@ -69,6 +70,7 @@ This architectural option has been selected as this is not only the encouraged a
 
 
 ## Game Objects and Variables
+
 * [Game Objects](Game-Objects)
 * [Game Variables](Game-Variables)
 
