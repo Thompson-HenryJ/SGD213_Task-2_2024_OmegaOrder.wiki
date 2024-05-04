@@ -13,6 +13,7 @@ Mr Begouff has listed the following games as influences for the FPS template:
 * Doom
 * Halo 1 & 2
 * Duke Nukem
+
 The game is required to have a basic AI that controls enemy characters, enabling them to move around, and, when they are within range of the player, look in their direction.
 The player character should be able to move and look around, and to equip and swap between two weapons, and have the ability to throw a grenade.
 
