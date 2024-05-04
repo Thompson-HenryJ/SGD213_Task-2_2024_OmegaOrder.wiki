@@ -12,3 +12,5 @@
 | Reload | Key Press 'R' | Face Button Left |
 | SwapWeapons | Mouse 2 | Face Button Top |
 | Jump | Key Press 'SPACE' | Face Button Bottom |
+
+(Home)[Home]
