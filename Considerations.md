@@ -4,6 +4,8 @@
 
 #### Issue
 IT resources failure
+#### Assessing
+
 #### Mitigation
 Use of on campus resources
 #### Monitoring
@@ -40,5 +42,9 @@ Team members should use all means necessary to communicate to the rest of the te
 
 ### Risks specific to Henry
 ### Risks specific to Fraser
+
+#### Issue 
+Mental Health Risk
+
 ### Risks specific to Edward
 
