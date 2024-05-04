@@ -13,4 +13,6 @@
 | SwapWeapons | Mouse 2 | Face Button Top |
 | Jump | Key Press 'SPACE' | Face Button Bottom |
 
+---
+
 [Home](Home)
