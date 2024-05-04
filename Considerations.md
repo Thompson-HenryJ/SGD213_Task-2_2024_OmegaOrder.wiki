@@ -5,7 +5,7 @@
 #### Issue
 IT resources failure
 #### Assessing
-
+-
 #### Mitigation
 Use of on campus resources
 #### Monitoring
