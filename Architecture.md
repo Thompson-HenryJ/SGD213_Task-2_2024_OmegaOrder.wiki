@@ -1,6 +1,7 @@
 # Architecture
 
 ## Architectural Options
+<!--- Description of all assessed architectural options and their pros and cons. --->
 
 ### Option 1: Entity-Component-System (ESC)
 Separates gameObjects into three categories. These are _Entities_, which are core objects. _Components_, which encapsulate specific behaviours or properties of entities. Finally _Systems_ which are responsible for processing and acting upon entities with their components
@@ -88,4 +89,5 @@ This architectural option has been selected as this is not only the encouraged a
 
 ---
 
+<!--- Link to home page of document --->
 [Home](Home)
