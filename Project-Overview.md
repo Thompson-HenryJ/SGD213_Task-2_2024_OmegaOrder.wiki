@@ -92,7 +92,7 @@ As a team we are committed to fulfilling our roles as programmers to provide a p
 | --- | --- | --- | --- |
 | Henry Thompson | 1142867 | 05/05/2024 | Henry Thompson (use commit as confirmation of agreement) |
 | Fraser Medhurst | 1099028 | 05/05/2024| Fraser Medhurst (use commit as confirmation of agreement)|
-| Edward Adams | 1161360 | _____ | __________ |
+| Edward Adams | 1161360 | 05/05/2024 | Edward Adams (use commit as confirmation of agreement) |
 
 ---
 
