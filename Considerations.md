@@ -41,6 +41,25 @@ Team members should use all means necessary to communicate to the rest of the te
 ---
 
 ### Risks specific to Henry
+
+#### Issue
+Work commitments
+#### Assessing
+Henry has a casual position at his job requiring him to be unavailable during the day Friday through Sunday but also may have to work throughout the week on occasion
+#### Mitigation
+The effects of this issue can be mitigated through constant and clear communication between Henry and the rest of the team as to whether his work interferes with any deadlines.
+#### Monitoring
+Keeping clear communication lines open between team members to ensure that all events are discussed clearly to avoid problems arrising as a result
+
+#### Issue
+General Mental Health Issues
+#### Assessing
+Henry suffers from anxiety and issues relating to previous employment that affect his mental health at times.
+#### Mitigation
+Clear communication to help alleviate stress and worries between team members allowing everyone to focus on any related tasks
+#### Monitoring
+Keeping check with team members to ensure all tasks are being completed within time frames
+
 ### Risks specific to Fraser
 
 #### Issue 
