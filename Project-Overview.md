@@ -52,7 +52,7 @@ The player character should be able to move and look around, and to equip and sw
 * Quality transparent project management (add the client)
 * Does not require high quality art
 * Can use basic geometry
-* Product be delivered functional
+* Product to be delivered fully functional
 * Coder should be easy to read and adjust
 
 ### Assumptions
