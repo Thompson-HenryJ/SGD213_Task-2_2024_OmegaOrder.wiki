@@ -1,4 +1,6 @@
 <!--- Links for table of content for shortcuts --->
+# Table of Contents
+
 [Project Overview](Project-Overview)
 
 [Architecture](Architecture)
