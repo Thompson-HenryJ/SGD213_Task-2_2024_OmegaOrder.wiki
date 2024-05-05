@@ -88,7 +88,7 @@ Trying to identify which tasks, if there are specific ones whether they’re per
 #### Mitigation
 Looking into time management tools to help maintain and manage efficient task completion. Environment adjustments such as working in a more work friendly environment, for example the university class rooms. For time management and task timeline, creating daily to do lists and assessing how long tasks are going to take, better to overestimate than underestimate.
 #### Monitoring
-Potentially assess the completion of said to do list at the end of each day or week, understanding which tasks I'm underestimating which will also tell me where I need to put more of my time into. While doing this, I will be able to tell if changing environments will improve my efficiency.
+Potentially assess the completion of said to do list at the end of each day or week, understanding which tasks Edward may be underestimating which will also tell him where he may need to put more of his time into. While doing this, Edward will be able to tell if changing environments will improve his efficiency.
 
 ---
 
