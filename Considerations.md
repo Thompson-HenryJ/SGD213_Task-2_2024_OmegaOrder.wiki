@@ -49,7 +49,7 @@ Henry has a casual position at his job requiring him to be unavailable during th
 #### Mitigation
 The effects of this issue can be mitigated through constant and clear communication between Henry and the rest of the team as to whether his work interferes with any deadlines.
 #### Monitoring
-Keeping clear communication lines open between team members to ensure that all events are discussed clearly to avoid problems arrising as a result
+Keeping clear communication lines open between team members to ensure that all events are discussed clearly to avoid problems arising as a result
 
 #### Issue
 General Mental Health Issues
@@ -71,6 +71,7 @@ The project would benefit from regular communication between Fraser and the rest
 #### Monitoring
 -
 ### Risks specific to Edward
+
 
 ---
 
