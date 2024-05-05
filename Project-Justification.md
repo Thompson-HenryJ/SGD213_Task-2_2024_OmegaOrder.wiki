@@ -68,6 +68,7 @@ Overall the entire template / idea is mainly focusing on the FPS aspect with lit
 Without a final response to the last few questions, we decided upon the players death to completely restart the level without adding any extra work. For a project name we decided upon 'Project Begouff'. Finally with there being no win-screen or scoring system, we've decided at the current moment there is no objective for the player however this can be changed easily at a later date. 
 
 What stuck out was the AI aspect of the FPS, on-top of that the game being a 3D game instead of 2D. This template has a range of ideas which can further fuel even more ideas. Aside from those points, it was in the teams interest to work on a FPS game with a few different aspects, not just the player character.
+
 ---
 <!--- Links to previous page and home page of document --->
 
