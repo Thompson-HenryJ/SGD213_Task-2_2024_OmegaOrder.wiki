@@ -29,6 +29,8 @@ The player character should be able to move and look around, and to equip and sw
 31st of May 2024
 
 ### Justification
+<!--- Link to the justification page of the document --->
+
 * [Project Justification](Project-Justification)
 
 ---
@@ -44,6 +46,7 @@ The player character should be able to move and look around, and to equip and sw
 ---
 
 ## Milestones
+<!--- Required time lines of the project --->
 
 | Phase | Completion Date |
 | --- | --- |
@@ -54,6 +57,8 @@ The player character should be able to move and look around, and to equip and sw
 ## Agreement 
 
 ### Signatures
+<!--- Signatures of all included parties --->
+
 #### Client
 | Client Name | Date | Signature |
 | --- | --- | --- |
@@ -68,4 +73,5 @@ The player character should be able to move and look around, and to equip and sw
 
 ---
 
+<!--- Link back to the main page of the document --->
 [Home](Home)
