@@ -1,6 +1,8 @@
 # Client Specification Document
 ## Project Begouff
 ### Omega Order 
+<!--- Team logo --->
+![OmegaOrder](https://github.com/Thompson-HenryJ/SGD213_Task-2_2024_OmegaOrder/assets/161411671/3bfff679-481c-4310-8aee-8ed07c84c363)
 
 <!--- List of all team members and our contact information --->
 
