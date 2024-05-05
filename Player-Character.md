@@ -1,3 +1,5 @@
+## Player Character Important Game Events
+
 | Event Cause | Consequence |
 |--- | --- |
 | Overlapping with ammo pickup | Players ammo count increases. Pickup object is destroyed from scene |
