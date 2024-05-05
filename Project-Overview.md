@@ -77,6 +77,7 @@ The player character should be able to move and look around, and to equip and sw
 ---
 
 ## Agreement 
+As a team we are committed to fulfilling our roles as programmers to provide a product that is inclusive of all the asked upon requirements by the deadline of the 31st of May 2024.
 
 ### Signatures
 <!--- Signatures of all included parties --->
