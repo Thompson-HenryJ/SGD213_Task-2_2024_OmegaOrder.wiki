@@ -3,6 +3,8 @@
 
 [Project Overview](Project-Overview)
 
+[Project Justification](Project-Justification)
+
 [Architecture](Architecture)
 
 [Considerations](Considerations)
