@@ -1,6 +1,12 @@
 
 ## Brief
 
+Client is looking for a game inspired by the play styles of games such as: Doom, Halo 1 & 2, Quake. This will be completed by creating a game build that has:
+- A first person shooter template. Controlling the player character from a camera positioned in the first person perspective
+- Allowing the use of a minimum of 2 weapons that the player can switch between
+- Having patrolling enemies that lose health and 'die'
+- 
+
 ---
 
 ## Communication
