@@ -11,4 +11,5 @@
 
 ---
 
+<!--- Link to main page of the wiki --->
 [Home](Home)
