@@ -71,6 +71,7 @@ The player character should be able to move and look around, and to equip and sw
 
 | Phase | Completion Date |
 | --- | --- |
+| Completion of Client Specification Document | 5th of May 2024 |
 | Due Date | 31st of May 2024 |
 
 ---
