@@ -19,6 +19,10 @@ Mr Begouff has listed the following games as influences for the FPS template:
 The game is required to have a basic AI that controls enemy characters, enabling them to move around, and, when they are within range of the player, look in their direction.
 The player character should be able to move and look around, and to equip and swap between two weapons, and have the ability to throw a grenade.
 
+### Simplified Game Play Flow Chart
+
+<!--- Image file for the simplified Game Play Flow Chart --->
+![GamePlaySimplified](https://github.com/Thompson-HenryJ/SGD213_Task-2_2024_OmegaOrder/assets/161411671/5f424efc-5653-4f57-a923-d2cdb962c0e6)
 
 ---
 
