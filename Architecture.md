@@ -66,6 +66,7 @@ This is Unity’s inherently encouraged architecture and it's because of the des
 This architectural option has been selected as this is not only the encouraged architectural form by unity, but also the most used option by our team allowing us to utilise our prior knowledge and experience to complete this project effectively within our given time frame.
 
 [UML Diagram](UML-Diagram)
+[Game Play Flow Chart](Game-Play-Flow-Chart)
 
 ---
 
