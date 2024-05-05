@@ -59,7 +59,15 @@ Client is looking for a game inspired by the play styles of games such as: Doom,
 
 ## Justification
 <!--- Justification of why the project has been taken on --->
+Justifying why we chose this project was because of the style of the idea, we really liked the whole FPS aspect based around the standard 'Doom, Halo 1-2, Quake and Duke Nukem-style'.
 
+We went through a fair few design choices based on the original brief, ranging from the player to the world around and the enemies. From the original brief there were things like the player character and it's camera, two weapon slots with added grenade function. With back and forth communication with Daniell we were able to figure out which aspects and features are wanted/needed and which are not.
+
+Overall the entire template / idea is mainly focusing on the FPS aspect with little to no goals, no win-screen is needed, this is an example which is coming directly from Daniell. The AI and their use of NavMesh AI for basic patrolling between points. No scoring system required. The main player characters health to be regenerative as-well as a shield pickup similar to Halo which was stated by Daniell. 
+
+Without a final response to the last few questions, we decided upon the players death to completely restart the level without adding any extra work. For a project name we decided upon 'Project Begouff'. Finally with there being no win-screen or scoring system, we've decided at the current moment there is no objective for the player however this can be changed easily at a later date. 
+
+What stuck out was the AI aspect of the FPS, on-top of that the game being a 3D game instead of 2D. This template has a range of ideas which can further fuel even more ideas. Aside from those points, it was in the teams interest to work on a FPS game with a few different aspects, not just the player character.
 ---
 <!--- Links to previous page and home page of document --->
 
