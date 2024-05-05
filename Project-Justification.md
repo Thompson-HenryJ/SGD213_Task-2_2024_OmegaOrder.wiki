@@ -3,9 +3,14 @@
 
 Client is looking for a game inspired by the play styles of games such as: Doom, Halo 1 & 2, Quake. This will be completed by creating a game build that has:
 - A first person shooter template. Controlling the player character from a camera positioned in the first person perspective
+- The player will be able to collect additional weapons, and weapon pickup points should be able to be added for testing purposes.
+- Player needs to have health functionality in the game
+- Player needs to be able to heal and pickup ammo
 - Allowing the use of a minimum of 2 weapons that the player can switch between
-- Having patrolling enemies that lose health and 'die'
-- 
+- The game is to be designed for release on the PC platform, but should have controller support included.
+- The enemy AI should be able to patrol between at least two points, and can use a basic NavMesh AI to accomplish this.
+- Patrolling enemies should be able to take damage and 'die'
+
 
 ---
 
