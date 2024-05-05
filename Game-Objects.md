@@ -1,5 +1,7 @@
 # Game Objects
 
+<!--- List of all game objects --->
+
 | Game Object | Description | Type |
 | --- | --- | --- |
 | Current Level | The current scene that the player is existing on | Level Scene |
@@ -13,6 +15,8 @@
 | Weapon Pickup | Picks up and unlocks the specified weapon for player |   |
 
 ---
+
+<!--- Links to previous page and home page of document --->
 
 [Back](Architecture)
 
