@@ -3,8 +3,7 @@
 ### General and Team risks
 <!--- general team risks and constraints --->
 
-#### Issue
-IT resources failure
+#### **Issue: IT resources failure**
 #### Assessing
 _Null_
 #### Mitigation
@@ -12,8 +11,8 @@ Use of on campus resources
 #### Monitoring
 Constant contact with group incase of issue arising
 
-#### Issue
-General Illness
+
+#### **Issue: General Illness**
 #### Assessing
 Keeping track of personal conditions and any additional stresses
 #### Mitigation
@@ -21,8 +20,8 @@ Focusing on allocating tasks between group members to try and keep everyone expe
 #### Monitoring
 Constant contact with group incase of issue arising
 
-#### Issue
-Lack of knowledge
+
+#### **Issue: Lack of knowledge**
 #### Assessing
 We are in the stage where we are still learning thus do not have a full understanding as to what we don't know. As such we may be unable to identify which areas of the project will take additional time and effort to research and complete. 
 #### Mitigation
@@ -30,8 +29,8 @@ Focusing on communication between team members whilst also communicating with ou
 #### Monitoring
 Constant contact with group incase of issue arising
 
-#### Issue
-Conflicting Priorities and Time Constraints
+
+#### **Issue: Conflicting Priorities and Time Constraints**
 #### Assessing
 As students, each member of the team has a number of assessments competing for their time and which are due at approximately the same date that the project is due for submission.
 #### Mitigation
