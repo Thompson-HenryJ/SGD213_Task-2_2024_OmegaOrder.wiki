@@ -6,6 +6,8 @@ Project Begouff
 ---
 
 ### Description 
+<!--- Description of the project whilst also outlining the requirements provided by the client --->
+
 
 The client, Daniell Begouff, is an educator that is currently teaching in the Creative Industries field.  Their history includes being a game developer for a major game studio, having worked on the sequel to a game that is recognised as being one of the most influential and pioneering first person shooter games of all time.
 The client has requested that OmegaOrder develop a template for a First Person Shooter game that he can use for educational purposes in his classes.
