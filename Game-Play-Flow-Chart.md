@@ -1,7 +1,8 @@
 # Game Play Flow Chart
 <!--- A flow chart depicting all interaction within the game representing game play loop --->
 
-![Game Play Flow Chart](https://github.com/GamePlayFlow.png)
+[OmegaOrder_Task2_GamePlayFlowDiagram.pdf](https://github.com/Thompson-HenryJ/SGD213_Task-2_2024_OmegaOrder/files/15212227/OmegaOrder_Task2_GamePlayFlowDiagram.pdf)
+
 
 ---
 
