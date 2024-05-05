@@ -61,7 +61,7 @@ Client is looking for a game inspired by the play styles of games such as: Doom,
 <!--- Justification of why the project has been taken on --->
 
 ---
-<!--- Links to previous page in the document and the home page of the document --->
+<!--- Links to previous page and home page of document --->
 
 [Back](Project-Overview)
 
