@@ -59,15 +59,15 @@ Client is looking for a game inspired by the play styles of games such as: Doom,
 
 ## Justification
 <!--- Justification of why the project has been taken on --->
-Justifying why we chose this project was because of the style of the idea, we really liked the whole FPS aspect based around the standard 'Doom, Halo 1-2, Quake and Duke Nukem-style'.
+Omega Order accepted the request to develop an FPS game template because our affinity with retro FPS games that have that "Doom, Halo 1-2, Quake and Duke Nukem-style".
 
-We went through a fair few design choices based on the original brief, ranging from the player to the world around and the enemies. From the original brief there were things like the player character and it's camera, two weapon slots with added grenade function. With back and forth communication with Daniell we were able to figure out which aspects and features are wanted/needed and which are not.
+We have adhered to the original brief by ensuring that we have designed a template for the game that includes the aspects of the game that the client originally requested (namely the  player character and it's camera, two weapon slots and an added grenade function).  We have added some additional functionality that we feel is core to the retro games that Mr Begouff mentioned, and clarified how the client wished for some of these features to function.
 
-Overall the entire template / idea is mainly focusing on the FPS aspect with little to no goals, no win-screen is needed, this is an example which is coming directly from Daniell. The AI and their use of NavMesh AI for basic patrolling between points. No scoring system required. The main player characters health to be regenerative as-well as a shield pickup similar to Halo which was stated by Daniell. 
+Main discussion points included the platforms that the final games that used the FPS template would run on, whether or not the weapons systems should be restricted to two weapons or if there are plans to expand on these in the future, how the enemies might be controlled, and what happens to them on death, and discussions around objectives and win conditions.
 
-Without a final response to the last few questions, we decided upon the players death to completely restart the level without adding any extra work. For a project name we decided upon 'Project Begouff'. Finally with there being no win-screen or scoring system, we've decided at the current moment there is no objective for the player however this can be changed easily at a later date. 
+There were a few questions that we submitted to the client that remain unanswered at the time of this submission.  For a project name we decided upon 'Project Begouff', in honor of the client.  We have omitted any player objective, but have included a "restart" key bind to allow any game developers using this template an easy way to reload their game for playtesting purposes.  Finally, we have decided to have the game objects freeze in place, and then the game level to restart in the instance that the player dies.  This gives any game developers using this template a basic mechanic around death but also the opportunity to implement a "fade to black", or to add in a player death animation, or to replace the playerCharacters death function as they see fit.
 
-What stuck out was the AI aspect of the FPS, on-top of that the game being a 3D game instead of 2D. This template has a range of ideas which can further fuel even more ideas. Aside from those points, it was in the teams interest to work on a FPS game with a few different aspects, not just the player character.
+The AI aspect of the FPS really appealed to us and the opportunity to apply some of the game mechanics that we have previously been applying in a 2D game to this 3D setting. We also recognize the value of developing a template to be used in an educational setting, and the need to both document any features that we implement and to keep these features simple and easy to follow for students to be able to build upon these.
 
 ---
 <!--- Links to previous page and home page of document --->
