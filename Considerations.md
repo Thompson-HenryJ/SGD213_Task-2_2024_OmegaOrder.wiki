@@ -11,7 +11,7 @@ Use of on campus resources
 #### Monitoring
 Constant contact with group incase of issue arising
 
-
+---
 
 #### **Issue: General Illness**
 #### Assessing
@@ -21,7 +21,7 @@ Focusing on allocating tasks between group members to try and keep everyone expe
 #### Monitoring
 Constant contact with group incase of issue arising
 
-
+---
 
 #### **Issue: Lack of knowledge**
 #### Assessing
@@ -31,7 +31,7 @@ Focusing on communication between team members whilst also communicating with ou
 #### Monitoring
 Constant contact with group incase of issue arising
 
-
+---
 
 #### **Issue: Conflicting Priorities and Time Constraints**
 #### Assessing
