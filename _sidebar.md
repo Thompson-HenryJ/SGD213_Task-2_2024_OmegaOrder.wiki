@@ -1,6 +1,8 @@
 <!--- Links for table of content for shortcuts --->
 # Table of Contents
 
+[Home Page](Home)
+
 [Project Overview](Project-Overview)
 
 > [Project Justification](Project-Justification)
