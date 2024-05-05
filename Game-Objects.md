@@ -5,7 +5,7 @@
 | Game Object | Description | Type |
 | --- | --- | --- |
 | Current Level | The current scene that the player is existing on | Level Scene |
-| Player Character | Character the user will be able to control | Pawn |
+| Player Character | Character the user will be able to control | Character |
 | Bullet | A 3D object to be used as a projectile, spawned upon firing | Projectile |
 | Birdshot | A 3D object to be used as a projectile, spawned upon firing | Projectile |
 | Grenade | A 3D object (grenade) to be used as a throwable object | Projectile |
