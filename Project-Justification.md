@@ -1,6 +1,8 @@
 
 ## Brief
 
+<!--- Breakdown of the requirements of the project as specified by the client--->
+
 Client is looking for a game inspired by the play styles of games such as: Doom, Halo 1 & 2, Quake. This will be completed by creating a game build that has:
 - A first person shooter template. Controlling the player character from a camera positioned in the first person perspective
 - The player will be able to collect additional weapons, and weapon pickup points should be able to be added for testing purposes.
@@ -15,6 +17,7 @@ Client is looking for a game inspired by the play styles of games such as: Doom,
 ---
 
 ## Communication
+<!--- Communication between our team and the client --->
 
 ### Fraser's Email Correspondence
 
@@ -55,9 +58,10 @@ Client is looking for a game inspired by the play styles of games such as: Doom,
 ---
 
 ## Justification
-
+<!--- Justification of why the project has been taken on --->
 
 ---
+<!--- Links to previous page in the document and the home page of the document --->
 
 [Back](Project-Overview)
 
