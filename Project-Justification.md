@@ -35,11 +35,14 @@
 * Firstly, there's the player and the problem if they die. Would you like checkpoints, respawn locations which can be selected by the player, or would you prefer the player to just respawn at the beginning of the level?
 >
 
+
 * As a team we would like to assign a suitable project name to the project, do you have a proposed name for the game / games that may use this template?
 > 
 
+
 * As for the win-screen, we are aware it isn't required and same goes for the scoring system. However, do you need us to include an object for the game? For example, the player might need to reach a certain location.
 > 
+
 
 ---
 
