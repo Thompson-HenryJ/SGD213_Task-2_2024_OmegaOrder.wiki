@@ -6,6 +6,7 @@
 (Requires Google Account)
 ## Trello Board
 [Trello Link](https://trello.com/b/UIedTWqo/sgd2132024task2omegaorder)
+(Requires Invite to Board)
 
 ---
 
