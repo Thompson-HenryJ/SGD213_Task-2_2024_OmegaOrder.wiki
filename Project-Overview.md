@@ -38,10 +38,27 @@ The player character should be able to move and look around, and to equip and sw
 ## Statement of Works
 
 ### Requirements
+* Needs the product by 31st of May
+* Gameplay should be fast-paced
+* Should be quick to restart
+* Feedback is a major point
+* People should be drawn to it by it's concept
+* Needs to function as requested
 
 ### Expectations
+* Project delivered on time
+* Weekly updates on progress
+* Communication with the client when design issues encountered
+* Quality transparent project management (add the client)
+* Does not require high quality art
+* Can use basic geometry
+* Product be delivered functional
+* Coder should be easy to read and adjust
 
 ### Assumptions
+* UI art does not need to be high quality, will just use basic Unity UI sprites
+* Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
+* Since audio isn't the focus of this project we will be using free audio samples
 
 ---
 
