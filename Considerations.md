@@ -69,7 +69,7 @@ Keeping check with team members to ensure all tasks are being completed within t
 ### Risks specific to Fraser
 <!--- Risks and constraints specific to team member Fraser --->
 
-#### Issue 
+#### Issue
 Mental Health Risk
 #### Assessing
 Fraser suffers from Major Depressive Disorder which can impact on his concentration and motivation.  Additionally, his working environment isn’t very conducive to study. Likelihood is high. Severity is low-moderate.
