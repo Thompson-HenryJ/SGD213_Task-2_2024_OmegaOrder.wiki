@@ -1,4 +1,6 @@
 ## Enemy Character Important Game Events
+<!--- List of important game events relating to the enemy character --->
+
 
 | Event Cause | Consequence |
 | --- | --- |
@@ -10,6 +12,8 @@
 
 
 --- 
+
+<!--- Links to previous page and home page of document --->
 
 [Back](Architecture)
 
