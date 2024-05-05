@@ -7,6 +7,12 @@
 
 [Architecture](Architecture)
 
+> [UML Diagram](UML-Diagram)
+> [Game Play Flow Diagram](Game-Play-Flow-Chart)
+> [Game Objects](Game-Objects)
+> [Game Variables](Game-Variables)
+>
+
 [Considerations](Considerations)
 
 [Appendix](Appendix)
