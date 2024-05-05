@@ -1,3 +1,5 @@
+## Enemy Character Important Game Events
+
 | Event Cause | Consequence |
 | --- | --- |
 | Overlaps with player bullet | Subtract damage from enemy health | 
