@@ -8,10 +8,18 @@
 [Architecture](Architecture)
 
 > [UML Diagram](UML-Diagram)
+
 > [Game Play Flow Diagram](Game-Play-Flow-Chart)
+
 > [Game Objects](Game-Objects)
+
 > [Game Variables](Game-Variables)
->
+
+> [Player Character Game Events](Player-Character)
+
+> [Enemy Character Game Events](Enemy-Character)
+
+> [Input Mappings](Input-Mappings)
 
 [Considerations](Considerations)
 
