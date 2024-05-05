@@ -1,4 +1,5 @@
 # Input Mappings
+<!--- List of all input mappings --->
 
 | Action | Input Mapping (Keyboard and Mouse) | Input Mapping (Controller Support |
 | --- | --- | --- |
@@ -14,6 +15,8 @@
 | Jump | Key Press 'SPACE' | Face Button Bottom |
 
 ---
+
+<!--- Links to previous page and home page of document --->
 
 [Back](Architecture)
 
