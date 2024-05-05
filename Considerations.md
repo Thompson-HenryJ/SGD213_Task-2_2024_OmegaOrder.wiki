@@ -12,6 +12,7 @@ Use of on campus resources
 Constant contact with group incase of issue arising
 
 
+
 #### **Issue: General Illness**
 #### Assessing
 Keeping track of personal conditions and any additional stresses
@@ -21,6 +22,7 @@ Focusing on allocating tasks between group members to try and keep everyone expe
 Constant contact with group incase of issue arising
 
 
+
 #### **Issue: Lack of knowledge**
 #### Assessing
 We are in the stage where we are still learning thus do not have a full understanding as to what we don't know. As such we may be unable to identify which areas of the project will take additional time and effort to research and complete. 
@@ -28,6 +30,7 @@ We are in the stage where we are still learning thus do not have a full understa
 Focusing on communication between team members whilst also communicating with our lecturer in class to help determine where we may fall behind
 #### Monitoring
 Constant contact with group incase of issue arising
+
 
 
 #### **Issue: Conflicting Priorities and Time Constraints**
