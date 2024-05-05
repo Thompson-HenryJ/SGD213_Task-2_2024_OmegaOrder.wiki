@@ -9,7 +9,7 @@
 | Enemy bullet overlaps with player | Subtract damage from player health |
 | Player runs out of health | Destroy player avatar and reload level |
 | Player runs out of bullets | Disable shoot functionality |
-| Player defeats all enemies | Finish game (For prototype only, close game) |
+
 
 ---
 
