@@ -1,6 +1,6 @@
-[Architecture](Architecture)
-
 [Project Overview](Project-Overview)
+
+[Architecture](Architecture)
 
 [Considerations](Considerations)
 
