@@ -60,6 +60,8 @@ Clear communication to help alleviate stress and worries between team members al
 #### Monitoring
 Keeping check with team members to ensure all tasks are being completed within time frames
 
+---
+
 ### Risks specific to Fraser
 
 #### Issue 
@@ -70,6 +72,9 @@ Fraser suffers from Major Depressive Disorder which can impact on his concentrat
 The project would benefit from regular communication between Fraser and the rest of the team members to keep him focused and on task, in line with the deadlines that have been agreed upon for each of the components of the project.  To mitigate the issues around his working environment, Fraser undertakes his work as much as possible when others in his household are either away or asleep.
 #### Monitoring
 -
+
+---
+
 ### Risks specific to Edward
 
 
