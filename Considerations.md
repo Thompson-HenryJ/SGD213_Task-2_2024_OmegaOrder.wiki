@@ -6,7 +6,7 @@
 #### Issue
 IT resources failure
 #### Assessing
--
+_Null_
 #### Mitigation
 Use of on campus resources
 #### Monitoring
@@ -74,7 +74,7 @@ Fraser suffers from Major Depressive Disorder which can impact on his concentrat
 #### Mitigation
 The project would benefit from regular communication between Fraser and the rest of the team members to keep him focused and on task, in line with the deadlines that have been agreed upon for each of the components of the project.  To mitigate the issues around his working environment, Fraser undertakes his work as much as possible when others in his household are either away or asleep.
 #### Monitoring
--
+Team members may have to check in with Fraser a little more often to make sure that he isn't becoming overwhelmed and to try and alleviate stress where possible.
 
 ---
 
