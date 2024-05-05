@@ -1,4 +1,4 @@
-[//]: #links to exterior websites for all of our teams blueprinting and brainstorming processes
+<!--- links to exterior websites for all of our teams blueprinting and brainstorming processes --->
 
 ## Technical Specification Document Blueprint
 [Blueprint Link](https://docs.google.com/document/d/1ltw8j_p6h21Yjp4xc_3CP5R8O7wZpaqDyFShhhbEWto/edit?usp=sharing)
