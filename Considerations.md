@@ -1,6 +1,7 @@
 ## Risks and Constraints
 
 ### General and Team risks
+<!--- general team risks and constraints --->
 
 #### Issue
 IT resources failure
@@ -41,6 +42,7 @@ Team members should use all means necessary to communicate to the rest of the te
 ---
 
 ### Risks specific to Henry
+<!--- Risks and constraints specific to team member Henry --->
 
 #### Issue
 Work commitments
@@ -63,6 +65,7 @@ Keeping check with team members to ensure all tasks are being completed within t
 ---
 
 ### Risks specific to Fraser
+<!--- Risks and constraints specific to team member Fraser --->
 
 #### Issue 
 Mental Health Risk
@@ -76,8 +79,18 @@ The project would benefit from regular communication between Fraser and the rest
 ---
 
 ### Risks specific to Edward
+<!--- Risks and constraints specific to team member Edward --->
 
+#### Issue
+Ability to properly time manage, with Edward both under and overestimating amounts of time certain tasks will take. Not just university related but personal tasks. On top of this Edward is more easily distractible from tasks so home isn’t an ideal place of work during the day.
+#### Assessing
+Trying to identify which tasks, if there are specific ones whether they’re personal or work related, where Edward misjudges the time it’ll take to appropriately complete the task. To understand how frequent this happens. Also assessing the distraction aspect, what are the common factors and why does it happen.
+#### Mitigation
+Looking into time management tools to help maintain and manage efficient task completion. Environment adjustments such as working in a more work friendly environment, for example the university class rooms. For time management and task timeline, creating daily to do lists and assessing how long tasks are going to take, better to overestimate than underestimate.
+#### Monitoring
+Potentially assess the completion of said to do list at the end of each day or week, understanding which tasks I'm underestimating which will also tell me where I need to put more of my time into. While doing this, I will be able to tell if changing environments will improve my efficiency.
 
 ---
 
+<!--- Link to home page of the document --->
 [Home](Home)
