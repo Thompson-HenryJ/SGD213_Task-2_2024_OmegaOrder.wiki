@@ -17,7 +17,7 @@
 | crouchSFX | Sound played when crouching | AudioSource |
 | weapon2 | Secondary weapon slot | GameObject |
 | weaponSwapSFX | Sound played when swapping weapons | AudioSource |
-| activeWeaponSlot | Current weapon being used | Int |
+| activeWeaponSlot | Current weapon being used | Integer |
 | walkSpeed | Speed of character when walking | Float |
 | characterHeight | Characters normal height | Float |
 | reloadDuration | How long reload takes | Float | 
@@ -93,10 +93,10 @@
 | noAmmoSFX | Sound played when trigger is pulled when player has no ammo | AudioSource |
 | shootSFX | Sound played when weapon is fired | AudioSource |
 | reloadSFX | Sound played when weapon is reloaded | AudioSource |
-| currentAmmo | Current ammo count on character | Float |
-| maxAmmo | Max ammo count for character | Float |
-| currentClip | Current ammo count in weapon | Float |
-| maxClip | Max ammo count for weapon | Float |
+| currentAmmo | Current ammo count on character | Integer |
+| maxAmmo | Max ammo count for character | Integer |
+| currentClip | Current ammo count in weapon | Integer |
+| maxClip | Max ammo count for weapon | Integer |
 | projectile | Bullet being fired | GameObject |
 
 ---
@@ -104,7 +104,7 @@
 ## Enemy Character
 <!--- List of variables used by the Enemy Character --->
 
-| Variable Name | What it is used for | Type
+| Variable Name | What it is used for | Type |
 | --- | --- | --- |
 | walkSpeed | Speed of character when walking | Float |
 | characterHeight | Characters normal height | Float |
@@ -114,7 +114,7 @@
 | jumpSFX | Sound played when jumping | AudioSource |
 | IHealth | Interface controlling health features | Interface |
 | playerRef| Reference to player character | GameObject |
-| activeWeaponSlot | Current active weapon on character | Int |
+| activeWeaponSlot | Current active weapon on character | Integer |
 
 ---
 
